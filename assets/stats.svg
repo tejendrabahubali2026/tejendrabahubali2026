@@ -18,7 +18,7 @@
   
   <g class="fade">
        <text class="label" x="20" y="58">📦 Public Repositories</text>
-       <text class="value" x="475" y="58" text-anchor="end">2</text>
+       <text class="value" x="475" y="58" text-anchor="end">26</text>
      </g>
   <g class="fade">
        <text class="label" x="20" y="84">💾 Total Commits</text>
@@ -30,7 +30,7 @@
      </g>
   <g class="fade">
        <text class="label" x="20" y="136">⭐ Total Stars</text>
-       <text class="value" x="475" y="136" text-anchor="end">0</text>
+       <text class="value" x="475" y="136" text-anchor="end">4</text>
      </g>
   <text class="label" x="20" y="160">GitHub stats</text>
 
