@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="158" viewBox="0 0 495 158" role="img" aria-label="🌐 Top Languages">
+  <style>
+  .card { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: #e6edf3; }
+  .label { font-size: 12px; fill: #8b949e; }
+  .value { font-size: 13px; font-weight: 600; fill: #e6edf3; }
+  .big { font-size: 28px; font-weight: 700; fill: #FC6D26; }
+  .bar-bg { fill: #21262d; }
+  .bar-fg { fill: #FC6D26; transform-origin: 0 0; animation: grow 1.2s ease-out both; }
+  .flame { transform-origin: center; animation: pulse 1.6s ease-in-out infinite; }
+  .fade { animation: fadein 0.8s ease-out both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+  @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+</style>
+  <rect class="card" x="0.5" y="0.5" width="494" height="157" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text class="title" x="20" y="30">🌐 Top Languages</text>
+  <g class="fade">
+            <text class="label" x="20" y="56">JavaScript</text>
+            <rect class="bar-bg" x="130" y="46" width="315" height="8" rx="4"/>
+            <rect class="bar-fg" x="130" y="46" width="246" height="8" rx="4"/>
+            <text class="value" x="475" y="56" text-anchor="end">78%</text>
+          </g>
+<g class="fade">
+            <text class="label" x="20" y="82">CSS</text>
+            <rect class="bar-bg" x="130" y="72" width="315" height="8" rx="4"/>
+            <rect class="bar-fg" x="130" y="72" width="61" height="8" rx="4"/>
+            <text class="value" x="475" y="82" text-anchor="end">19.5%</text>
+          </g>
+<g class="fade">
+            <text class="label" x="20" y="108">HTML</text>
+            <rect class="bar-bg" x="130" y="98" width="315" height="8" rx="4"/>
+            <rect class="bar-fg" x="130" y="98" width="8" height="8" rx="4"/>
+            <text class="value" x="475" y="108" text-anchor="end">2.5%</text>
+          </g>
+</svg>
+
+<!-- GitHub -->
