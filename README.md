@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-<!--
+<!--<!-- AUTO-STACK:START -->
+<!-- AUTO-STACK:END -->
 **tejendrabahubali2026/tejendrabahubali2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
