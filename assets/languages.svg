@@ -18,32 +18,32 @@
   <g class="fade">
             <text class="label" x="20" y="56">C++</text>
             <rect class="bar-bg" x="130" y="46" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="46" width="139" height="8" rx="4"/>
-            <text class="value" x="475" y="56" text-anchor="end">44.2%</text>
+            <rect class="bar-fg" x="130" y="46" width="147" height="8" rx="4"/>
+            <text class="value" x="475" y="56" text-anchor="end">46.6%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="82">JavaScript</text>
             <rect class="bar-bg" x="130" y="72" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="72" width="78" height="8" rx="4"/>
-            <text class="value" x="475" y="82" text-anchor="end">24.8%</text>
+            <rect class="bar-fg" x="130" y="72" width="69" height="8" rx="4"/>
+            <text class="value" x="475" y="82" text-anchor="end">21.8%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="108">TypeScript</text>
             <rect class="bar-bg" x="130" y="98" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="98" width="54" height="8" rx="4"/>
-            <text class="value" x="475" y="108" text-anchor="end">17.3%</text>
+            <rect class="bar-fg" x="130" y="98" width="58" height="8" rx="4"/>
+            <text class="value" x="475" y="108" text-anchor="end">18.3%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="134">CSS</text>
             <rect class="bar-bg" x="130" y="124" width="315" height="8" rx="4"/>
             <rect class="bar-fg" x="130" y="124" width="17" height="8" rx="4"/>
-            <text class="value" x="475" y="134" text-anchor="end">5.3%</text>
+            <text class="value" x="475" y="134" text-anchor="end">5.4%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="160">C</text>
             <rect class="bar-bg" x="130" y="150" width="315" height="8" rx="4"/>
             <rect class="bar-fg" x="130" y="150" width="9" height="8" rx="4"/>
-            <text class="value" x="475" y="160" text-anchor="end">2.7%</text>
+            <text class="value" x="475" y="160" text-anchor="end">2.9%</text>
           </g>
 </svg>
 

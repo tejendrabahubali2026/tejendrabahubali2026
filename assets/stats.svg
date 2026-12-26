@@ -17,12 +17,12 @@
   <text class="title" x="20" y="30">📊 Profile Stats</text>
   
   <g class="fade">
-       <text class="label" x="20" y="58">📦 Public Repositories</text>
+       <text class="label" x="20" y="58">📦 Total Repositories</text>
        <text class="value" x="475" y="58" text-anchor="end">34</text>
      </g>
   <g class="fade">
        <text class="label" x="20" y="84">💾 Total Commits</text>
-       <text class="value" x="475" y="84" text-anchor="end">557</text>
+       <text class="value" x="475" y="84" text-anchor="end">842</text>
      </g>
   <g class="fade">
        <text class="label" x="20" y="110">🔀 Pull Requests</text>
