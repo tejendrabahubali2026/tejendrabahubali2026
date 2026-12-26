@@ -18,26 +18,26 @@
   <g class="fade">
             <text class="label" x="20" y="56">C++</text>
             <rect class="bar-bg" x="130" y="46" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="46" width="140" height="8" rx="4"/>
-            <text class="value" x="475" y="56" text-anchor="end">44.4%</text>
+            <rect class="bar-fg" x="130" y="46" width="139" height="8" rx="4"/>
+            <text class="value" x="475" y="56" text-anchor="end">44.2%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="82">JavaScript</text>
             <rect class="bar-bg" x="130" y="72" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="72" width="77" height="8" rx="4"/>
-            <text class="value" x="475" y="82" text-anchor="end">24.5%</text>
+            <rect class="bar-fg" x="130" y="72" width="78" height="8" rx="4"/>
+            <text class="value" x="475" y="82" text-anchor="end">24.8%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="108">TypeScript</text>
             <rect class="bar-bg" x="130" y="98" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="98" width="55" height="8" rx="4"/>
-            <text class="value" x="475" y="108" text-anchor="end">17.4%</text>
+            <rect class="bar-fg" x="130" y="98" width="54" height="8" rx="4"/>
+            <text class="value" x="475" y="108" text-anchor="end">17.3%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="134">CSS</text>
             <rect class="bar-bg" x="130" y="124" width="315" height="8" rx="4"/>
-            <rect class="bar-fg" x="130" y="124" width="16" height="8" rx="4"/>
-            <text class="value" x="475" y="134" text-anchor="end">5.2%</text>
+            <rect class="bar-fg" x="130" y="124" width="17" height="8" rx="4"/>
+            <text class="value" x="475" y="134" text-anchor="end">5.3%</text>
           </g>
 <g class="fade">
             <text class="label" x="20" y="160">C</text>

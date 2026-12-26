@@ -20,12 +20,12 @@
     <text font-size="26">🔥</text>
   </g>
   <g class="fade" transform="translate(20,70)">
-       <text class="big" x="0" y="0">810</text>
+       <text class="big" x="0" y="0">846</text>
        <text class="label" x="0" y="22">Total Contributions</text>
        
      </g>
   <g class="fade" transform="translate(187.5,70)">
-       <text class="big" x="0" y="0">2</text>
+       <text class="big" x="0" y="0">1</text>
        <text class="label" x="0" y="22">Current Streak</text>
        
      </g>
